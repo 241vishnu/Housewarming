@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Griha Pravesh Invitation</title>
+<meta name="description" content="You are warmly invited to bless our new home. Griha Pravesh puja and lunch. గృహప్రవేశ శుభలేఖ.">
+<meta property="og:title" content="Griha Pravesh · గృహప్రవేశ శుభలేఖ">
+<meta property="og:description" content="Join us to bless our new home.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@500;700&family=Playfair+Display:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<nav aria-label="Sections"><div class="nb"><ul>
+<li><a href="#home" data-t="nHome"></a></li><li><a href="#countdown" data-t="nCount"></a></li><li><a href="#schedule" data-t="nSched"></a></li><li><a href="#venue" data-t="nVenue"></a></li><li><a href="#contact" data-t="nContact"></a></li>
+</ul></div></nav>
+<button class="lang" id="langBtn" type="button"></button>
+
+<header id="home" class="poster">
+  <img class="frame" src="images/toran.webp" alt="" width="967" height="530" fetchpriority="high">
+  <i class="glow g1"></i><i class="glow g2"></i><i class="glow g3"></i><i class="glow g4"></i>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="main">
+    <svg class="mandala" viewBox="-200 -200 400 400" fill="none" stroke="#C9A227" stroke-width="1.2" aria-hidden="true"><g id="mg"></g></svg>
+    <div class="in"><p class="invoke" data-t="invoke"></p><span class="om" aria-hidden="true">ॐ</span></div>
+    <h1 class="in" style="animation-delay:.15s" data-t="h1"></h1>
+    <div class="orn" aria-hidden="true"></div>
+    <p class="hosted in" style="animation-delay:.3s"><strong id="hostLine"></strong><span data-t="hostedLbl"></span></p>
+    <div class="orn" aria-hidden="true"></div>
+    <div class="date in" style="animation-delay:.45s"><div class="d" id="heroDate"></div><div class="t" id="heroTime"></div></div>
+    <p class="at in" style="animation-delay:.55s"><b data-t="at"></b> <span id="heroAt"></span></p>
+    <p class="ph in" style="animation-delay:.65s"><a id="heroPh"></a></p>
+  </div>
+  <div class="door">
+    <i class="beam"></i>
+    <div class="doorin">
+      <div class="gl"><img class="dg" src="images/garland.webp" alt="" width="325" height="225" loading="lazy"></div>
+      <div class="gl r"><img class="dg" src="images/garland.webp" alt="" width="325" height="225" loading="lazy"></div>
+      <img class="ds" src="images/door.webp" alt="A couple welcoming a cow at the doorway of their new home" width="800" height="800" loading="lazy">
+    </div>
+  </div>
+</header>
+
+<section id="countdown" class="bd" aria-labelledby="cdh">
+  <div class="wrap">
+    <h2 id="cdh" data-t="cdTitle"></h2><div class="rule" aria-hidden="true"></div>
+    <div class="cd" id="cd" role="timer" aria-live="off">
+      <div><b id="cdD">--</b><span data-t="dDays"></span></div><div><b id="cdH">--</b><span data-t="dHours"></span></div>
+      <div><b id="cdM">--</b><span data-t="dMin"></span></div><div><b id="cdS">--</b><span data-t="dSec"></span></div>
+    </div>
+    <p id="cdMsg" hidden></p>
+  </div>
+</section>
+
+<section class="welcome" aria-labelledby="wh">
+  <img class="corner l" src="images/corner.webp" alt="" width="432" height="360" loading="lazy"><img class="corner r" src="images/corner.webp" alt="" width="432" height="360" loading="lazy">
+  <div class="wrap rv">
+    <h2 id="wh" data-t="wTitle"></h2><div class="rule" aria-hidden="true"></div>
+    <p class="body" data-t="wBody"></p>
+    <p class="gift" data-t="wGift"></p>
+    <p class="sig"><span data-t="wSign"></span><span id="sigName"></span></p>
+  </div>
+</section>
+
+<section class="sched bd" id="schedule" aria-labelledby="sh">
+  <div class="wrap rv">
+    <h2 id="sh" data-t="sTitle"></h2><div class="rule" aria-hidden="true"></div>
+    <div class="cards" id="events"></div>
+  </div>
+</section>
+
+<section id="venue" aria-labelledby="vh">
+  <div class="wrap rv">
+    <h2 id="vh" data-t="vTitle"></h2><div class="rule" aria-hidden="true"></div>
+    <address id="addr"></address>
+    <ul class="notes" id="notes"></ul>
+    <div class="btns">
+      <a class="btn" id="mapBtn" target="_blank" rel="noopener" data-t="mapBtn"></a>
+      <button class="btn alt" id="icsBtn" type="button" data-t="icsBtn"></button>
+    </div>
+    <div class="map"><iframe id="mapFrame" title="Map" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ch">
+  <div class="wrap rv">
+    <h2 id="ch" data-t="cTitle"></h2><div class="rule" aria-hidden="true"></div>
+    <div class="cards" id="hostCards"></div>
+    <div class="share"><a class="btn alt" id="shareBtn" target="_blank" rel="noopener" data-t="share"></a></div>
+  </div>
+</section>
+
+<footer class="bd">
+  <svg viewBox="-24 -16 48 28" aria-hidden="true"><g fill="#D4AF37"><ellipse cy="-4" rx="4.5" ry="10"/><ellipse cy="-4" rx="4.5" ry="10" transform="rotate(-38 0 6)"/><ellipse cy="-4" rx="4.5" ry="10" transform="rotate(38 0 6)"/><ellipse cy="-4" rx="4" ry="9" transform="rotate(-72 0 6)"/><ellipse cy="-4" rx="4" ry="9" transform="rotate(72 0 6)"/></g><path d="M-20 9h40" stroke="#D4AF37" stroke-width="1.5"/></svg>
+  <p data-t="foot"></p><small id="footSmall"></small>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
